@@ -1,7 +1,7 @@
 # Aquarium Ammonia Monitoring System
 
 **Course:** CPE 301 — Embedded Systems Design  
-**Group name:** NO GROUP
+**Group name:** Final Project 39
 **Team member:** Aaron Frater
 
 This Arduino Mega 2560 prototype uses a SparkFun AS7343 spectral sensor
